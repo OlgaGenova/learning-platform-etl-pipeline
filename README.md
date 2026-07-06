@@ -209,3 +209,12 @@ Google Sheets is used as a lightweight reporting layer.
 Email notification is sent after the Google Sheets upload step.
 
 Logs are stored locally and old log files are removed automatically.
+
+## Security notes
+
+The following files should not be committed to GitHub:
+
+```text
+.env
+credentials/*.json
+logs/*.log
